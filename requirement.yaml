@@ -1,0 +1,29 @@
+# Environment conda untuk notebook ILT 7 - Statistik untuk Data Scientist
+#
+# Membuat environment baru:
+#   conda env create -f requirement.yaml
+# Memperbarui environment python312 yang sudah ada:
+#   conda env update -n python312 -f requirement.yaml --prune
+#
+name: python312
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+
+  # Komputasi numerik dan data tabular
+  - numpy>=1.26
+  - pandas>=2.2
+
+  # Statistik: distribusi, uji hipotesis, ANOVA, power analysis
+  - scipy>=1.13
+  - statsmodels>=0.14
+
+  # Visualisasi
+  - matplotlib>=3.8
+  - seaborn>=0.13
+
+  # Lingkungan notebook
+  - jupyterlab>=4.0
+  - ipykernel>=6.29
+  - ipywidgets>=8.1      # slider interaktif (CLT, Type I/II error)
