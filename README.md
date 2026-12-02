@@ -20,6 +20,7 @@ Setelah mengerjakan notebook ini, Anda diharapkan mampu:
 | 03 | `03_variabel_acak_dan_fungsi_distribusi.ipynb` | Variabel acak diskrit/kontinu, PMF, PDF, CDF | 18–22 |
 | 04 | `04_distribusi_sampling_dan_clt.ipynb` | Distribusi data vs sampling, Central Limit Theorem | 23–24 |
 | 05 | `05_studi_kasus_pizza_express.ipynb` | Studi kasus PMF, PDF, CDF | 25–33 |
+| 05b | `05b_studi_kasus_gosend_express.ipynb` | Studi kasus GoSend Express (latihan mandiri) | — |
 | 06 | `06_pengujian_hipotesis_langkah_1_2.ipynb` | Merumuskan hipotesis, pengumpulan data | 36–43 |
 | 07 | `07_memilih_metode_uji_statistik.ipynb` | t-test, ANOVA, uji non-parametrik | 44–46 |
 | 08 | `08_statistik_uji_pvalue_keputusan.ipynb` | Statistik uji, p-value, α, pelaporan | 47–50 |
@@ -36,7 +37,7 @@ asah-ilt-07/
 ├── README.md          # dokumen ini
 ├── PLAN.md            # rencana isi setiap notebook
 ├── requirement.yaml   # definisi environment conda (python312)
-└── notebooks/         # notebook 00–11
+└── notebooks/         # notebook 00–11 + 05b
 ```
 
 ## Persiapan environment

@@ -31,6 +31,7 @@ asah-ilt-07/
     ├── 03_variabel_acak_dan_fungsi_distribusi.ipynb
     ├── 04_distribusi_sampling_dan_clt.ipynb
     ├── 05_studi_kasus_pizza_express.ipynb
+    ├── 05b_studi_kasus_gosend_express.ipynb
     ├── 06_pengujian_hipotesis_langkah_1_2.ipynb
     ├── 07_memilih_metode_uji_statistik.ipynb
     ├── 08_statistik_uji_pvalue_keputusan.ipynb
@@ -98,6 +99,18 @@ asah-ilt-07/
 | CDF diskrit | $F_X(2) = P(X \le 2)$ dan langkah penjumlahannya |
 | CDF kontinu | $F_Y(18) = (18-10)/20 = 0{,}40$ secara analitik, dengan `scipy.stats.uniform`, dan secara empiris dari data |
 | Interpretasi bisnis | Markdown: SLA, stok bahan baku |
+
+### 05b · Studi Kasus GoSend Express (latihan mandiri)
+| Konsep | Contoh kode |
+|---|---|
+| Data diskrit dan kontinu | Bangkitkan 100 pengiriman: jumlah paket (diskrit) dan waktu tempuh (Uniform(15, 45)) |
+| PMF dari data | Tabel frekuensi → probabilitas. Jawab "Peluang kirim 2 paket?" |
+| Visualisasi PMF | Diagram batang, perbandingan empiris vs teoretis |
+| PDF Uniform(15, 45) | $f(t) = 1/30$, plot, luas area 15–45 = 1 |
+| CDF diskrit | $F_T(3) = P(T \le 3)$ = peluang mengirim ≤ 3 paket |
+| CDF kontinu | $F_Y(25) = (25-15)/30 = 0{,}333$ secara analitik, dengan `scipy.stats.uniform`, dan secara empiris dari data |
+| Interpretasi bisnis | Markdown: alokasi armada (motor vs mobil), evaluasi SLA pengiriman |
+| Insight tambahan | Diskusi tentang distribusi eksponensial untuk kedatangan order on-demand |
 
 ### 06 · Pengujian Hipotesis: Langkah 1–2 (slide 36–43)
 | Konsep | Contoh kode |
@@ -169,10 +182,11 @@ Notebook akan mengikuti versi yang benar dan menambahkan catatan singkat bila be
 
 1. Setup: `requirement.yaml`, `README.md`, folder `notebooks/`. **(selesai)**
 2. Notebook 00–05 (Section 1: Variabel Acak, Populasi, dan Sampel).
-3. Notebook 06–10 (Section 2: Pengujian Hipotesis).
-4. Notebook 11 (Statistik Komputasi).
-5. Verifikasi: jalankan semua notebook dari awal dengan `jupyter nbconvert --to notebook --execute` di env `python312`. Pastikan tidak ada error dan seluruh plot muncul.
-6. Review bahasa: konsistensi istilah dan kesesuaian dengan level S1.
+3. Notebook 05b (Latihan mandiri studi kasus GoSend Express).
+4. Notebook 06–10 (Section 2: Pengujian Hipotesis).
+5. Notebook 11 (Statistik Komputasi).
+6. Verifikasi: jalankan semua notebook dari awal dengan `jupyter nbconvert --to notebook --execute` di env `python312`. Pastikan tidak ada error dan seluruh plot muncul.
+7. Review bahasa: konsistensi istilah dan kesesuaian dengan level S1.
 
 ## 6. Hal yang perlu dikonfirmasi
 
