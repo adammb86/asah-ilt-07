@@ -37,6 +37,7 @@ asah-ilt-07/
     ├── 08_statistik_uji_pvalue_keputusan.ipynb
     ├── 09_error_tipe_I_dan_II.ipynb
     ├── 10_hands_on_ab_test_engagement.ipynb
+    ├── 10b_hands_on_ab_test_metode_belajar.ipynb
     └── 11_statistik_komputasi.ipynb
 ```
 
@@ -154,6 +155,19 @@ asah-ilt-07/
 Alur lengkap enam langkah dalam satu kasus: data sintetis pengguna kontrol vs treatment (durasi sesi) → EDA → $H_0$/$H_a$ → cek asumsi → t-test Welch dan Mann-Whitney sebagai pembanding → p-value dan keputusan → laporan untuk stakeholder.
 Catatan: notebook ini **pelengkap** Colab resmi di slide 52, bukan pengganti.
 
+### 10b · Hands-on: A/B Test Metode Belajar (latihan mandiri — domain pendidikan)
+| Konsep | Contoh kode |
+|---|---|
+| Konteks bisnis | Platform bimbel online menguji metode interaktif (video + kuis adaptif) vs konvensional (teks + latihan) |
+| Generate data | Nilai ujian sintetis: kontrol ~ Normal(65, 10), treatment ~ Normal(71, 10), n=200 per grup |
+| EDA | Boxplot, histogram, `describe()`, violin plot perbandingan |
+| Rumuskan hipotesis | $H_0: \mu_{\text{interaktif}} = \mu_{\text{konvensional}}$, $H_a: \mu_{\text{interaktif}} > \mu_{\text{konvensional}}$ |
+| Cek asumsi | Shapiro-Wilk, Levene, Q-Q plot |
+| Uji statistik | Independent t-test (Welch), Mann-Whitney U |
+| Effect size | Cohen's d, confidence interval selisih mean |
+| Keputusan & laporan | Markdown terstruktur untuk stakeholder (kepala sekolah/kepala kurikulum) |
+| Diskusi domain | Biaya implementasi, skalabilitas, potensi bias (Hawthorne effect, selection bias) |
+
 ### 11 · Pendekatan Statistik Komputasi (slide 53)
 | Konsep | Contoh kode |
 |---|---|
@@ -184,7 +198,8 @@ Notebook akan mengikuti versi yang benar dan menambahkan catatan singkat bila be
 2. Notebook 00–05 (Section 1: Variabel Acak, Populasi, dan Sampel).
 3. Notebook 05b (Latihan mandiri studi kasus GoSend Express).
 4. Notebook 06–10 (Section 2: Pengujian Hipotesis).
-5. Notebook 11 (Statistik Komputasi).
+5. Notebook 10b (Latihan mandiri A/B test domain pendidikan).
+6. Notebook 11 (Statistik Komputasi).
 6. Verifikasi: jalankan semua notebook dari awal dengan `jupyter nbconvert --to notebook --execute` di env `python312`. Pastikan tidak ada error dan seluruh plot muncul.
 7. Review bahasa: konsistensi istilah dan kesesuaian dengan level S1.
 

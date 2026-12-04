@@ -26,6 +26,7 @@ Setelah mengerjakan notebook ini, Anda diharapkan mampu:
 | 08 | `08_statistik_uji_pvalue_keputusan.ipynb` | Statistik uji, p-value, α, pelaporan | 47–50 |
 | 09 | `09_error_tipe_I_dan_II.ipynb` | Type I/II error dan power | 51 |
 | 10 | `10_hands_on_ab_test_engagement.ipynb` | Hands-on A/B test end-to-end | 52 |
+| 10b | `10b_hands_on_ab_test_metode_belajar.ipynb` | A/B Test Metode Belajar (latihan mandiri) | — |
 | 11 | `11_statistik_komputasi.ipynb` | Bootstrapping, permutation test, Monte Carlo | 53 |
 
 Rencana rinci setiap notebook ada di [PLAN.md](PLAN.md).
@@ -37,7 +38,7 @@ asah-ilt-07/
 ├── README.md          # dokumen ini
 ├── PLAN.md            # rencana isi setiap notebook
 ├── requirement.yaml   # definisi environment conda (python312)
-└── notebooks/         # notebook 00–11 + 05b
+└── notebooks/         # notebook 00–11 + 05b, 10b
 ```
 
 ## Persiapan environment
